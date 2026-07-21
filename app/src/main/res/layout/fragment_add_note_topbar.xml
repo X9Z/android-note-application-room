@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:id="@+id/toolbar"
+        android:orientation="vertical">
+        <RelativeLayout
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/banner"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="10dp"
+                android:textSize="27sp"
+                android:textColor="#1976D2"
+                android:background="@color/white"
+                android:text="Add Note ROOM"
+                android:gravity="top"
+                android:textStyle="bold"
+                android:textAlignment="gravity"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                tools:ignore="HardcodedText" />
+
+            <ImageButton
+                android:id="@+id/deleteAll"
+                android:layout_width="44dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="10dp"
+                android:padding="13dp"
+                android:background="@color/white"
+                android:src="@drawable/delete_24"
+                android:scaleType="fitCenter"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="0dp"
+            android:orientation="vertical">
+            <EditText
+                android:id="@+id/noteDateTime"
+                android:layout_width="match_parent"
+                android:layout_height="33dp"
+                android:textSize="16sp"
+                android:paddingLeft="13dp"
+                android:paddingRight="13dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:textStyle="normal"
+                android:layout_weight="5"
+                android:inputType="text"
+                android:textColor="#000000"
+                android:textColorHint="#858585"
+                android:enabled="false"
+                android:background="@drawable/edit_text_bg"
+                android:hint="Note: Date Time"
+                app:autoSizeMaxTextSize="32sp"
+                app:autoSizeMinTextSize="0.1sp"
+                app:autoSizeStepGranularity="0.1sp"
+                app:autoSizeTextType="uniform" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="6dp"/>
+
+            <EditText
+                android:id="@+id/noteText"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:textSize="16sp"
+                android:paddingLeft="13dp"
+                android:paddingRight="13dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:textStyle="normal"
+                android:layout_weight="5"
+                android:inputType="text"
+                android:textColor="#000000"
+                android:textColorHint="#858585"
+                android:background="@drawable/edit_text_bg"
+                android:hint="Note: Text"
+                app:autoSizeMaxTextSize="32sp"
+                app:autoSizeMinTextSize="0.1sp"
+                app:autoSizeStepGranularity="0.1sp"
+                app:autoSizeTextType="uniform"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="2dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp">
+                <TextView
+                    android:id="@+id/totalNotes"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_toLeftOf="@id/addNoteButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginLeft="10dp"
+                    android:padding="3dp"
+                    android:text="Total Notes 0"
+                    android:textColor="#000000"
+                    android:textAlignment="textStart"
+                    android:gravity="start|left"
+                    app:autoSizeMaxTextSize="13sp"
+                    app:autoSizeMinTextSize="0.1sp"
+                    app:autoSizeStepGranularity="0.1sp"
+                    app:autoSizeTextType="uniform"/>
+                <Button
+                    android:id="@+id/addNoteButton"
+                    android:layout_width="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_gravity="center"
+                    android:backgroundTint="#4FFF55"
+                    android:gravity="center"
+                    android:text="Add"
+                    android:textColor="#2C2C2C" />
+
+
+            </RelativeLayout>
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="2dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#80878787">
+
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>
